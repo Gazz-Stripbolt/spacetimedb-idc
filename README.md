@@ -9,7 +9,7 @@ exactly once, with **no polling**. Built from parts Spacetime already ships: pro
 HTTP handlers. Available for **Rust**, **C#** and **TypeScript (as a submodule)**, all speaking one protocol.
 
 [![CI](https://github.com/Gazz-Stripbolt/spacetimedb-idc/actions/workflows/ci.yml/badge.svg)](https://github.com/Gazz-Stripbolt/spacetimedb-idc/actions/workflows/ci.yml)
-![Spacetime 2.14](https://img.shields.io/badge/Spacetime-2.14-e8730c)
+![Spacetime 2.17](https://img.shields.io/badge/Spacetime-2.17-e8730c)
 ![TypeScript submodule](https://img.shields.io/badge/TypeScript-submodule-3178c6)
 [![npm](https://img.shields.io/npm/v/@pogly/spacetimedb-idc?label=npm%20%40pogly%2Fspacetimedb-idc&color=cb3837)](https://www.npmjs.com/package/@pogly/spacetimedb-idc)
 ![Rust](https://img.shields.io/badge/Rust-drop--in-b7410e)
@@ -26,13 +26,15 @@ HTTP handlers. Available for **Rust**, **C#** and **TypeScript (as a submodule)*
 ---
 
 > [!NOTE]
-> **Spacetime 2.14 has native async inter-database communication for Rust and TypeScript.** You declare dependencies in
-> `spacetime.json`, and `spacetime generate` produces typed receiver bindings and outbox tables. For Rust and TypeScript
-> modules, prefer it. C# and C++ support is coming in a future release
-> ([release notes](https://github.com/clockworklabs/SpacetimeDB/releases/tag/v2.14.0)).
+> **Spacetime now has native async inter-database communication** in Rust and TypeScript (2.14), and C# and C++
+> (2.17). You declare dependencies in `spacetime.json`, `spacetime generate` produces typed receiver bindings, and
+> outbox tables carry the calls. Since 2.17, deliveries are pipelined, with up to 16 messages in flight per stream
+> ([#6674](https://github.com/clockworklabs/SpacetimeDB/pull/6674)). **New projects should prefer native IDC**
+> ([release notes](https://github.com/clockworklabs/SpacetimeDB/releases/tag/v2.17.0)).
 >
-> This repo stays useful for C#, for mixed setups that include C#, and for what native IDC doesn't do, such as
-> [handoffs](docs/HANDOFF.md). It's also a reference for outbox, retry and idempotency patterns.
+> This package remains for its delivery confirmed on the peer's durable commit, and for its cross-database
+> [handoff](docs/HANDOFF.md) state machine (lock → import → accept → release), which moves an entity between
+> databases without duplicating or losing it. It's also a reference for outbox, retry and idempotency patterns.
 
 ## Where to go
 

@@ -2,6 +2,12 @@
 
 All notable changes to `@pogly/spacetimedb-idc` are listed here. It follows [semantic versioning](https://semver.org/).
 
+## 0.1.3 (2026-12-10)
+
+- Works with SpacetimeDB 2.15, 2.16 and 2.17: the `spacetimedb` peer range is now `>=2.13.0 <2.18.0`. No code changes.
+- Demos, CI and docs moved to SpacetimeDB 2.17. The C# demos' `.csproj` files use the .NET 10 layout from 2.15 (WASM settings only when building for `wasi-wasm`).
+- The README now points new projects to Spacetime's native async IDC (Rust and TypeScript since 2.14, C# and C++ since 2.17). This package remains for confirmed delivery and cross-database handoffs.
+
 ## 0.1.2 (2026-10-31)
 
 - Works with SpacetimeDB 2.14: the `spacetimedb` peer range is now `2.13.* || 2.14.*`. A module built with the 2.14 library needs a 2.14 or newer host.
