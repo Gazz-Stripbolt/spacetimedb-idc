@@ -1,6 +1,6 @@
 {
   "name": "@pogly/spacetimedb-idc",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Inter-database communication for SpacetimeDB, as a submodule: transactional outbox, push delivery, idempotent inbox and safe handoffs. Wire-compatible with idc.rs / Idc.cs.",
   "license": "MIT",
   "type": "module",
@@ -53,10 +53,10 @@
     "@noble/hashes": "^1.8.0"
   },
   "peerDependencies": {
-    "spacetimedb": "2.13.* || 2.14.*"
+    "spacetimedb": ">=2.13.0 <2.18.0"
   },
   "devDependencies": {
-    "spacetimedb": "2.14.*",
+    "spacetimedb": "2.17.*",
     "typescript": "^5.9.0"
   },
   "publishConfig": {
