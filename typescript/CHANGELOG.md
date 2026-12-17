@@ -2,6 +2,11 @@
 
 All notable changes to `@pogly/spacetimedb-idc` are listed here. It follows [semantic versioning](https://semver.org/).
 
+## 0.1.5 (2026-12-17)
+
+- SpacetimeDB 2.19: peer range widened to `>=2.13.0 <2.20.0`. No code changes.
+- Demos, CI and docs moved to SpacetimeDB 2.19.
+
 ## 0.1.4 (2026-12-10)
 
 - Works with SpacetimeDB 2.18: the `spacetimedb` peer range is now `>=2.13.0 <2.19.0`. No code changes.
