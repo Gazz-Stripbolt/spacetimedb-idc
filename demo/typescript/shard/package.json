@@ -8,7 +8,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "spacetimedb": "2.18.*",
+    "spacetimedb": "2.19.*",
     "@pogly/spacetimedb-idc": "*"
   },
   "devDependencies": {
